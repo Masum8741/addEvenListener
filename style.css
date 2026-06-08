@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+height: 400px;
+width: 500px;
+margin: auto;
+border: 1px solid ;
+padding: 15px 20px;
+}
+
+
+p{
+   margin-left: 20px;
+   margin-top: 10px;
+   width: 20rem;
+   padding: 15px 20px;
+   border: 1px solid;
+}
+
+h2{
+    margin-left:20px ;
+    margin-top: 10px;
+}
+
+ul li{
+    list-style: none;
+}
+.btn{
+    background: red;
+    color: white;
+    padding: 12px 20px;
+    margin-left: 20px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+}
+.texts{
+    margin-top: 10px;
+    margin-left: 20px;
+    padding: 12px 30px;
+    width: 20rem;
+}
